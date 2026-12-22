@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Shayanne 👋
 
-<!--
-**ShayanneCris/ShayanneCris** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student (3rd semester, distance learning) at Faculdade Impacta, based in São Paulo, Brazil.
 
-Here are some ideas to get you started:
+My focus is back-end development and automation:
+- Automating spreadsheets and reports
+- Connecting systems through APIs
+- Building alert bots that eliminate repetitive work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Building my portfolio with practical, deployable projects
+- Looking for remote internship opportunities and freelance projects
+- Improving my English for international remote work
+
+📫 LinkedIn: https://www.linkedin.com/in/shayanne-cristina-09566b213/
